@@ -23,6 +23,6 @@ Maintainer: Jinyang Zhang
 
 The code is released under the MIT License. See the `LICENSE` file for more detail
 
-## [Installation](https://github.com/Kevinzjy/CIRI-long/wiki/Installation)
+### [Installation](https://github.com/Kevinzjy/CIRI-long/wiki/Installation)
 
-## [Usage](https://github.com/Kevinzjy/CIRI-long/wiki/Usage)
+### [Usage](https://github.com/Kevinzjy/CIRI-long/wiki/Usage)
