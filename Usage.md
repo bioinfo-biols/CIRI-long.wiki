@@ -45,7 +45,7 @@ Demo dataset can be downloaded from the [GitHub release](https://github.com/Kevi
 
 ```
 # Download demo dataset
-wget https://github.com/Kevinzjy/CIRI-long/releases
+wget https://github.com/Kevinzjy/CIRI-long/releases/download/v0.6-alpha/CIRI-long_test_data.tar.gz
 
 # Decompress demo dataset
 tar zxvf CIRI-long_test_data.tar.gz
