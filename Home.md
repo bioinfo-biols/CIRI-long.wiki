@@ -7,7 +7,7 @@ Circular RNA Identification for Long-Reads Nanopore Sequencing Data
 
 ### Documentation
 
-Documentation is available oneline at https://github.com/Kevinzjy/CIRI-long/wiki
+Documentation is available oneline at [GitHub wiki](https://github.com/Kevinzjy/CIRI-long/wiki/Home)
 
 ### Author
 
@@ -22,3 +22,7 @@ Maintainer: Jinyang Zhang
 ### License
 
 The code is released under the MIT License. See the `LICENSE` file for more detail
+
+## [Installation](https://github.com/Kevinzjy/CIRI-long/wiki/Installation)
+
+## [Usage](https://github.com/Kevinzjy/CIRI-long/wiki/Usage)
