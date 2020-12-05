@@ -182,3 +182,21 @@ The attributes containing several pre-defined keys and values:
 **Expression matrix**
 
 `test_collpase.expression` contains the summarized expression level of circRNAs in all samples in `tsv` format.
+
+### Using non-canonical splice signals
+
+If you would like to use other splice signals, please modify the dict `SPLICE_SIGNAL` in [align.py](https://github.com/Kevinzjy/CIRI-long/blob/master/CIRI/align.py#L34) in format: {(5'SS, 3'SS): Priority}
+
+Default configuration:
+
+```Python
+SPLICE_SIGNAL = {
+    ('GT', 'AG'): 0,  # U2-type
+    ('GC', 'AG'): 1,  # U2-type
+    ('AT', 'AC'): 2,  # U12-type
+    ('GT', 'AC'): 2,  # U12-type
+    ('AT', 'AG'): 2,  # U12-type
+}
+```
+
+
