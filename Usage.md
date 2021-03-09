@@ -41,11 +41,11 @@ optional arguments:
 
 #### Example Usage:
 
-Demo dataset can be downloaded from the [GitHub release](https://github.com/Kevinzjy/CIRI-long/releases)
+Demo dataset can be downloaded from the [GitHub release](https://github.com/bioinfo-biols/CIRI-long/releases)
 
 ```
 # Download demo dataset
-wget https://github.com/Kevinzjy/CIRI-long/releases/download/v0.6-alpha/CIRI-long_test_data.tar.gz
+wget https://github.com/bioinfo-biols/CIRI-long/releases/download/v0.6-alpha/CIRI-long_test_data.tar.gz
 
 # Decompress demo dataset
 tar zxvf CIRI-long_test_data.tar.gz
