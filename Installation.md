@@ -9,6 +9,7 @@
 - python binding of minimap2 
 
 ## Install CIRI-long from source code
+
 Installation under `virtualenv` is highly recommended. You can simply clone the whole repository, then use `make` to start a complete installation
 
 ```bash
