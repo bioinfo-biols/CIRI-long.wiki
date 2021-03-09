@@ -6,13 +6,13 @@
 - CIRI-long requires pysam lib, which need executable binary and header of zlib, bzip2, xz, please refer to documentation of pysam for installation instructions
 - all python dependencies are listed in requirements.txt
 - `samtools` version `1.9` or higher
-- minimap2
+- python binding of minimap2 
 
 ## Install CIRI-long from source code
 Installation under `virtualenv` is highly recommended. You can simply clone the whole repository, then use `make` to start a complete installation
 
 ```bash
-git clone --recursive https://github.com/Kevinzjy/CIRI-long.git CIRI-long
+git clone https://github.com/bioinfo-biols/CIRI-long.git CIRI-long
 cd CIRI-long
 
 # Create virtual environment
@@ -29,3 +29,9 @@ make test
 ```
 
 The package should take less than 1 min to install on a normal computer.
+
+## Install CIRI-long using pip
+
+```bash
+pip install CIRI-long
+```
