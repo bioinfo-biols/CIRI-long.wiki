@@ -1,13 +1,15 @@
-## CIRI-long
+## CIRI-long: circular RNA identifier using long-read sequencing data
 
-[![Build Status](https://travis-ci.com/Kevinzjy/CIRI-long.svg?token=sq9vq2uzixNezTJhts8Z&branch=master)](https://travis-ci.com/Kevinzjy/CIRI-long)
-[![The MIT License](https://img.shields.io/badge/license-MIT-orange.svg)](https://github.com/Kevinzjy/CIRI-long/blob/master/LICENSE)
+[![Build Status](https://staging.travis-ci.com/bioinfo-biols/CIRI-long.svg?branch=master)](https://staging.travis-ci.com/bioinfo-biols/CIRI-long)
+![GitHub release (latest by date)](https://img.shields.io/github/v/release/bioinfo-biols/CIRI-long)
+[![The MIT License](https://img.shields.io/badge/license-MIT-orange.svg)](https://github.com/bioinfo-biols/CIRI-long/blob/master/LICENSE)
+![GitHub All Releases](https://img.shields.io/github/downloads/bioinfo-biols/CIRI-long/total)
 
 Circular RNA Identification for Long-Reads Nanopore Sequencing Data
 
 ### Documentation
 
-Documentation is available oneline at [GitHub wiki](https://github.com/Kevinzjy/CIRI-long/wiki/Home)
+Documentation is available online at https://github.com/bioinfo-biols/CIRI-long/wiki
 
 ### Author
 
@@ -17,7 +19,7 @@ Maintainer: Jinyang Zhang
 
 ### Release Notes
 
-- version 0.6.0: Update wiki 
+- version 1.0: First released version
 
 ### License
 
