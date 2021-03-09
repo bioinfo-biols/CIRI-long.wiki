@@ -52,7 +52,7 @@ tar zxvf CIRI-long_test_data.tar.gz
 cd test_data
 
 # Build bwa index before running CIRI-long
-bwa index mm10_chr12.fa mm10_chr12.fa
+bwa index -a bwtsw mm10_chr12.fa mm10_chr12.fa
 
 # Run CIRI-long to identify circular reads from sequencing reads
 CIRI-long call -i test_reads.fa \
